@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM demonstration</title>
+</head>
+<body>
+    <h1>Hello javascript dom</h1>
+    <p id="demo">this is before changing</p>
+    <button onclick="changeText()">click me</button>
+    <button onclick="changeColor()">Change Color </button>
+    <button onclick="alert('Hello')">Alert </button>
+
+    <script>
+        function changeText() {
+            document.getElementById("demo").innerHTML="THIS IS AFTER CHANGING";
+        }
+        function changeColor() {
+            document.getElementById("demo").style.color ="red";
+        }
+
+    </script>
+
+    
+</body>
+</html>
